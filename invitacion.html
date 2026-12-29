@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <title>¡Celebremos juntos!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="invitation-page">
+  <div class="butterfly-field" aria-hidden="true">
+    <span class="butterfly b1">🦋</span><span class="butterfly b2">🦋</span>
+    <span class="butterfly b3">🦋</span><span class="butterfly b4">🦋</span>
+    <span class="butterfly b5">🦋</span><span class="butterfly b6">🦋</span>
+    <span class="butterfly b7">🦋</span><span class="butterfly b8">🦋</span>
+    <span class="butterfly b9">🦋</span><span class="butterfly b10">🦋</span>
+    <span class="butterfly b11">🦋</span><span class="butterfly b12">🦋</span>
+    <span class="butterfly b13">🦋</span><span class="butterfly b14">🦋</span>
+  </div>
+
+  <main class="invitation-card">
+    <div class="top-ornament">🦋　✧　🦋</div>
+    <p class="eyebrow">¡Mi Bautizo!</p>
+    <h1 class="main-title">Emily Victoria</h1>
+    <p class="central-message">Tenemos el gusto de invitarte al bautizo de nuestra pequeña hija.</p>
+
+    <section class="photo-collage" aria-label="Collage de recuerdos">
+      <figure class="photo photo-one">
+        <img src="assets/foto-1.jpeg" alt="Foto especial 1" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder')">
+        <figcaption>Un recuerdo especial</figcaption>
+      </figure>
+      <figure class="photo photo-two">
+        <img src="assets/foto-2.jpeg" alt="Foto especial 2" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder')">
+        <figcaption>Momentos felices</figcaption>
+      </figure>
+      <figure class="photo photo-three">
+        <img src="assets/foto-3.jpeg" alt="Foto especial 3" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder')">
+        <figcaption>Sonrisas que quedan</figcaption>
+      </figure>
+      <figure class="photo photo-four">
+        <img src="assets/foto-4.jpeg" alt="Foto especial 4" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder')">
+        <figcaption>¡A celebrar!</figcaption>
+      </figure>
+    </section>
+
+    <section class="event-details">
+      <div class="detail">
+        <span class="detail-icon">♡</span>
+        <span class="detail-label">Fecha</span>
+        <strong>Martes 5 de enero de 2027</strong>
+      </div>
+      <div class="detail">
+        <span class="detail-icon">✧</span>
+        <span class="detail-label">Hora</span>
+        <strong>11:00 a.m.</strong>
+      </div>
+      <div class="detail">
+        <span class="detail-icon">⌖</span>
+        <span class="detail-label">Ubicacion</span>
+        <strong><a class="venue-link" href="https://maps.app.goo.gl/SDVSxWMo1XERgjBy8" target="_blank" rel="noopener noreferrer">Templo de San Idelfonso</a></strong>
+      </div>
+    </section>
+
+    <p class="rsvp-heading">¿Nos acompañas?</p>
+    <p class="rsvp-copy">Confírmanos tu respuesta por WhatsApp</p>
+    <div class="rsvp-buttons">
+      <a class="rsvp-button yes" id="yesButton" href="#">¡Sí, ahí estaré! 💗</a>
+      <a class="rsvp-button no" id="noButton" href="#">Esta vez no podré</a>
+    </div>
+    <p class="closing">¡Te esperamos con mucho cariño!</p>
+    <div class="bottom-ornament">🦋　✧　🦋</div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
